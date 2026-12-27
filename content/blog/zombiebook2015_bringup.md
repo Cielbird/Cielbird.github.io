@@ -1,6 +1,8 @@
 +++
-title = "Running Linux on a 2017 MacBook Pro"
+title = "Running Linux on a 2015 MacBook Pro"
+description = "Set-up notes"
 date = "2026-12-26"
+
 
 [taxonomies]
 tags=["linux"]
@@ -9,15 +11,16 @@ tags=["linux"]
 comment = true
 +++
 
-# System bring-up notes
+I hope this journal will help many others repurpose their old 2015 MacBook Pros, hopefully with a 
+little less struggle ! I did the same for a mid-2017 model, 
+[check it out here](@/blog/zombiebook2018_bringup.md).
 
 The laptop is a "Mid-2015 15-inch Macbook pro "Core i7" 2.2GHz". 
-You can now find this in the "product name" in the following file :
+These are the steps I took to install Linux on it.
 
-```sh
-$ cat /sys/devices/virtual/dmi/id/product_name 
-MacBookPro11,4
-```
+
+> You can now find this in the "product name" in the following file after installing Linux: 
+> `/sys/devices/virtual/dmi/id/product_name`.
 
 ## Keeping the original boot partition
 
@@ -103,3 +106,4 @@ sudo apt install cheese
 cheese
 ```
 
+Feel free to reach out for questions or comments !

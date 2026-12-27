@@ -1,5 +1,6 @@
 +++
 title = "Running Linux on a 2017 MacBook Pro"
+description = "Set-up notes"
 date = "2026-12-26"
 
 [taxonomies]
@@ -9,18 +10,15 @@ tags=["linux"]
 comment = true
 +++
 
-# System bring-up notes
+I hope this journal will help many others repurpose their old 2015 MacBook Pros, hopefully with a 
+little less struggle ! I did the same for a mid-2015 model, 
+[check it out here](@/blog/zombiebook2015_bringup.md).
 
 The laptop is a "Mid-2017 15-inch Macbook pro with Touchbar" (`MacBookPro14,3`). 
-You can now find this in the "product name" in the following file 
-`/sys/devices/virtual/dmi/id/product_name`.
+These are the steps I took to install Linux on it.
 
-The hostname (`zombiebook2018`) was chosen because the Macbook was bought in 2018, and 
-was brought back to life.
-
-# Log
-
-These are the steps I took to install Linux on the Mac
+> You can now find this in the "product name" in the following file after installing Linux: 
+> `/sys/devices/virtual/dmi/id/product_name`.
 
 ## Keeping the original boot partition
 
@@ -58,8 +56,8 @@ Finish filling out installer information.
 Boot into Ubuntu. The following don't work:
 - Speakers
 - WiFi
+- Bluetooth (I think ?)
 - Touchbar
-- Bluetooth (?)
 
 ## Update system
 
@@ -103,8 +101,6 @@ Reboot.
 ## Webcam
 
 The webcam drivers can be found in the FacetimeHD project on GitHub.
-
-A gist with a script to build and install 
 
 A script to do all of this that (almost) works out the box can be found here: 
 `https://gist.github.com/ukn/a2f85e3420ae7d0f64db2274a9bc106b`. I needed 
@@ -151,3 +147,5 @@ changes due to using Ubuntu instead of Arch.
 After doing the scripts, I needed to change `/usr/bin/modprobe` to `/usr/sbin/modprobe` in the 
 `/etc/systemd/system/apple-touchbar.service` file. Then, running the `systemctl start ...` command 
 worked.
+
+Feel free to reach out for questions or comments !

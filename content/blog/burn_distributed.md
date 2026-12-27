@@ -1,7 +1,7 @@
 +++
 title = "Distributed AI in Rust"
 date = "2025-09-01"
-updated = "2025-10-25"
+updated = "2026-12-26"
 
 [taxonomies]
 tags=["ai", "rust"]
@@ -9,6 +9,8 @@ tags=["ai", "rust"]
 [extra]
 comment = true
 +++
+
+*The content here is outdated now, but still an interesting read*
 
 # Introduction
 
