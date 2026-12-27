@@ -7,8 +7,7 @@ date = "2026-12-26"
 [taxonomies]
 tags=["linux"]
 
-[extra]
-comment = true
+
 +++
 
 I hope this journal will help many others repurpose their old 2015 MacBook Pros, hopefully with a 

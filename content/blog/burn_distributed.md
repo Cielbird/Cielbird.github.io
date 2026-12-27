@@ -6,8 +6,7 @@ updated = "2026-12-26"
 [taxonomies]
 tags=["ai", "rust"]
 
-[extra]
-comment = true
+
 +++
 
 *The content here is outdated now, but still an interesting read*

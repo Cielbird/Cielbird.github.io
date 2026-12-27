@@ -5,8 +5,7 @@ date = "2026-01-15"
 [taxonomies]
 tags=["rust", "games"]
 
-[extra]
-comment = true
+
 +++
 
 # Context

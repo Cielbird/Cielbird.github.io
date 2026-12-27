@@ -5,8 +5,7 @@ date = "2026-04-26"
 [taxonomies]
 tags=["vlsi"]
 
-[extra]
-comment = true
+
 +++
 
 I wanted to post this beauty here. 

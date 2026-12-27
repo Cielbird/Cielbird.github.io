@@ -6,8 +6,7 @@ updated = "2025-10-30"
 [taxonomies]
 tags=["fpga", "ai"]
 
-[extra]
-comment = true
+
 +++
 
 In this blog post, I'll talk about an interesting project I worked on, and what I would 
