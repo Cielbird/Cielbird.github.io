@@ -11,7 +11,7 @@ comment = true
 
 I wanted to post this beauty here. 
 
-{{ image(path="blog/r12_layout/layout.png", alt="R12 CPU Layout")}}
+{{ <image path="blog/r12_layout/layout.png" alt="R12 CPU Layout"/> }}
 
 This is a 12 bit processor, designed from the ground up, with the help of a friend. 
 It's my first time designing an integrated circuit this large and complicated.
@@ -27,4 +27,4 @@ capacitances and interconnect parasitics.
 
 And yes, it works. Here's a simple program running :
 
-{{ image(path="blog/r12_layout/modelsim_sim.png", alt="R12 CPU Sim")}}
+{{ <image  path="blog/r12_layout/modelsim_sim.png" alt="R12 CPU Sim" /> }}

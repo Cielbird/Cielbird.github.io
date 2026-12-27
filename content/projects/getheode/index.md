@@ -18,7 +18,7 @@ tags = ["rust", "wasm", "linguistics"]
 
 This demo showcases the `getheode apply` tool.
 
-{{ wasm_demo(src="/demos/getheode-demo/", height=120, title="Geþeode Apply Demo", fullscreen=true) }}
+{{ <wasm_demo src="/demos/getheode-demo/" height={120} title="Geþeode Apply Demo" fullscreen={true} /> }}
 
 ### Syntax
 

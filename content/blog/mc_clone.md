@@ -37,7 +37,7 @@ Nothing much interesting here. I did spend a lot of time structuring my engine f
 this to be possible outside of the actual engine code. I don't want to be working with Wgpu 
 buffers outside my engine code!
 
-{{ image(path="blog/mc_clone/voxel_mesh.png", alt="Voxel mesh example")}}
+{{ <image  path="blog/mc_clone/voxel_mesh.png" alt="Voxel mesh example" /> }}
 
 _This is what my voxel generation looks like now._
 
@@ -76,7 +76,7 @@ for each block face, so I could rotate UV coordinates as needed if a block was r
 
 This allowed me to do fun things that even Minecraft doesn't do. For example :
 
-{{ image(path="blog/mc_clone/voxels_rotated.png", alt="Voxels Rotated Example")}}
+{{ <image  path="blog/mc_clone/voxels_rotated.png" alt="Voxels Rotated Example" /> }}
 
 _Here, I'm not rotating the voxel model (actually, they're all part of the same model),_
 _I'm just changing the UV mapping of the mesh!_
