@@ -20,10 +20,10 @@ It was a sort of 'clown censorship device', funny and perfectly acceptable for t
 
 At first, we used a 256x256 black rectangle to mask the area detected by our red color detection.
 
-It was my job to implement a blur in the detection zone. This requires a convolutional filter, 
+It was my job to implement a blur in the detection zone. This requires a convolution filter, 
 with a blurring kernel. 
 
-{{ <image  path="blog/blurring_clowns/demo.jpg" alt="Demo" /> }}
+{{ <image path="blog/blurring_clowns/demo.jpg" caption="A friend trying the blurring filter"/> }}
 
 _This is what the clown censoring looked like. I had it configured to track a blue color,_
 _so I was holding up a blue paper on my nose. It was very fun to play with!_
@@ -104,7 +104,7 @@ Now I could assure the whole calculation would only take 5 clock cycles.
 type FSM_STATE is (IDLE, MULT, ADD_1, ADD_2, ADD_3, OUTPUT);
 ```
 
-{{ <image path="blog/blurring_clowns/pipeline.png" alt="5 stage pipeline"/> }}
+{{ <image path="blog/blurring_clowns/pipeline.png" caption="5 stage pipeline"/> }}
 
 Second, I used integers instead of floats in the calculations. 
 Using integers, I could simply multiply by 1, 2, and 4, and on the output step simply 
@@ -113,7 +113,7 @@ noticeable drop in the instability of the design.
 
 In the end, we had an architecture that looked something like this:
 
-{{ <image path="blog/blurring_clowns/full_diagram.png" alt="Architecture"/> }}
+{{ <image path="blog/blurring_clowns/full_diagram.png" caption="Logic architecture"/> }}
 
 Ultimately, this was a very fun project. Convolutions are everywhere, and opitimizing the calculation for a real-world application is pretty cool. The biggest mistake I made was ignoring BRAM. If I had used BRAM to 
 store the input image, I could have avoided downsampling and taken advantage of the 

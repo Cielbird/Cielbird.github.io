@@ -25,9 +25,7 @@ Distributed data parallel training (DDP) is a basic example of distributed train
 First, the training data is split between each device. Then, during each training step, each device does a forward and backward pass on its own batch of data. The resulting gradients are aggregated between each device. Each device then optimizes its model with the 
 new gradients. At this point the models have the same optimized parameters.
 
-{{ <image path="blog/burn_distributed/ddp.png" alt="Distributed Data Parallel"/> }}
-
-_Figure 1: Data distributed training on three devices_
+{{ <image path="blog/burn_distributed/ddp.png" caption="Figure 1: Data distributed training on three devices"/> }}
 
 This technique allows training time to be cut down significantly, as long as the gradient syncing
 is negligible. This technique still requires each device to store the entire 
@@ -54,9 +52,8 @@ Moreover, Burn _already has_ the tools for tensor communication between devices 
 
 For these reasons, we decided to implement our own collective operations crate called `burn-collective`. For intra-node communication, we use `Tensor::to_device`, taking advantage of all the backend specific optimisations. For inter-node communication, we use TCP/IP. This two-step separation will show up later.
 
-{{ <image path="blog/burn_distributed/stack.png" alt="Stack"/> }}
+{{ <image path="blog/burn_distributed/stack.png" caption="Figure 2: Pytorch and NCCL compared to Burn"/> }}
 
-_Figure 2: Pytorch and NCCL compared to Burn_
 
 # How Burn implements collective operations
 
@@ -73,8 +70,7 @@ Thankfully, we're not using Python.
 As said before, we can use `to_device` to take care of intra-node communication. We can assume the user will launch a thread for each GPU. So for one machine, we only need one process.
 
 <!-- ![burn_collective_architecture](burn_collective.png) -->
-{{ <image path="blog/burn_distributed/burn_collective.png" alt="Burn collective"/> }}
-_Figure 3: Burn collective: an example structure with 4 peers and 2 nodes_
+{{ <image path="blog/burn_distributed/burn_collective.png" caption="Figure 3: Burn collective: an example structure with 4 peers and 2 nodes"/> }}
 
 ## Local and global
 
@@ -116,21 +112,16 @@ Peers are arranged in a b-tree and reduce in parallel, achieving $O(\log_b(N))$ 
 
 Peers form a ring, slicing tensors and passing them around. This maximizes bandwidth usage but is more sensitive to latency.
 
-{{ <image path="blog/burn_distributed/methods.png" alt="all-reduce methods"/> }}
-
-_Figure 4: An overview of the three strategies_
+{{ <image path="blog/burn_distributed/methods.png" caption="Figure 4: An overview of the three strategies"/> }}
 
 ### Local strategy and global strategy
 
 Since the all-reduce is split on two levels, the local (intra-node) level and global (inter-node) level, we can use different local strategies for different nodes, and a different strategy on the global level. Below is a diagram that shows an example of a collective with 3 nodes, each using a different local strategy. 
 
 
-{{ <image path="blog/burn_distributed/method_local_global.png" alt="all-reduce-methods-local-global"/> }}
-
-
+{{ <image path="blog/burn_distributed/method_local_global.png" caption="All-reduce methods, global and local"/> }}
 
 ### Local ring downfall
-
 
 The `Centralized` and `Tree` strategies can be split into two operations: a reduce and a broadcast. A reduce operation aggregates all tensors onto one peer, and a broadcast distributes a tensor from one peer to all others.
 

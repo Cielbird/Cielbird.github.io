@@ -14,7 +14,7 @@ little less struggle ! I did the same for a mid-2015 model,
 [check it out here](@/blog/zombiebook2015_bringup.md).
 
 The laptop is a "Mid-2017 15-inch Macbook pro with Touchbar" (`MacBookPro14,3`). 
-These are the steps I took to install Linux on it.
+These are the steps I took to install Linux on it. I decided to go with **Ubuntu 24.04.5 LTS**.
 
 > You can now find this in the "product name" in the following file after installing Linux: 
 > `/sys/devices/virtual/dmi/id/product_name`.

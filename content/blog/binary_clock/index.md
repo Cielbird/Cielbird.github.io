@@ -14,8 +14,7 @@ lessons I've learned:
 3) LLMs can help, but nothing beats your own brains and guts when it comes to hardware.
 
 
-{{ <image path="blog/binary_clock/clock.png" width={640} alt="Binary Clock"/> }}
-<!-- caption="The \"binary-clock\""  -->
+{{ <image path="blog/binary_clock/clock.png" width={640} caption="The ''binary clock'' " /> }}
 
 You might be wondering how this is a clock. Each row in the LED matrix corresponds to the seconds, 
 minutes, hours, and week-day, respectively. The number for each row is displayed in binary.
@@ -34,10 +33,7 @@ form factor made the soldering of the MCU a hard task. My first power-on was a f
 trouble programming the chip, and turning the dial was making the LED flash, which was not normal 
 at all. Turns I had taken a picture of exactly what had gone wrong.
 
-> Try to spot the issue if you can !
-
-{{ <image path="blog/binary_clock/clock_pins.jpg" alt="Binary Clock"/> }}
-<!-- caption="Bad pin allignment" -->
+{{ <image path="blog/binary_clock/clock_pins.jpg" caption="Bad pin alignment the STM32"/> }}
 
 See those STM32 pins ? They're not quite aligned with the soldering pads, and I suspect that 
 even just a speck of dust would be enough to short two of them. I used a heat-gun to re-solder 
@@ -91,5 +87,5 @@ The conclusion to all of this is that, although AI is cool, I'd much rather have
 need in my own brain and be able to use my own gut feeling. Especially with hardware projects, 
 where my main tools are my eyes and hands.
 
-{{ <image path="blog/binary_clock/clock_microscope.jpg" alt="Binary Clock"/> }}
+{{ <image path="blog/binary_clock/clock_microscope.jpg" caption="Re-soldering the digital clock's crystal"/> }}
 

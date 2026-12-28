@@ -15,7 +15,7 @@ little less struggle ! I did the same for a mid-2017 model,
 [check it out here](@/blog/zombiebook2018_bringup.md).
 
 The laptop is a "Mid-2015 15-inch Macbook pro "Core i7" 2.2GHz". 
-These are the steps I took to install Linux on it.
+These are the steps I took to install Linux on it. I decided to go with **Ubuntu 24.04.5 LTS**.
 
 
 > You can now find this in the "product name" in the following file after installing Linux: 
