@@ -1,13 +1,13 @@
 +++
-title = "Lessons from my first bare-metal project"
+title = "Lessons from my first PCB project"
 date = "2026-12-27"
 
 [taxonomies]
 tags=["electronics"]
 +++
 
-I recently made an LED clock with an STM32G030F6P6, which is a mouthful. These are some of the 
-lessons I've learned:
+I recently made a PCB for an LED clock with an STM microcontroller. I didn't use any modules or 
+dev-boards. These are some of the lessons I've learned:
 
 1) Don't mess around when hand soldering small components
 2) Don't mess around when choosing a crystal for an oscillator
@@ -81,7 +81,8 @@ However, once the issue was found, AI was able to find the right crystal to use 
 one I had. After the fact, I still spent some time learning about Pierce oscillators to know 
 what I should have done in the first place. 
 
-Also, because I enjoy coding, I didn't use AI to code. 
+Also, because I enjoy coding, I didn't use AI to code. It was all bare-metal, and that's the most 
+fun way to write in C for me.
 
 The conclusion to all of this is that, although AI is cool, I'd much rather have the knowledge I 
 need in my own brain and be able to use my own gut feeling. Especially with hardware projects, 
