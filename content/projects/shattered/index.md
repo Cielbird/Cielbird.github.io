@@ -4,7 +4,7 @@ description = "A game jam game ranked in the top 3% of 5,600 submissions at GMTK
 date = 2021-06-11
 
 [extra]
-image = "shattered.png"
+image = "projects/shattered/shattered.png"
 link = "https://etn-25.itch.io/shattered"
 
 [taxonomies]

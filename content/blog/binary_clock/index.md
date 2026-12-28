@@ -3,7 +3,7 @@ title = "Lessons from my first PCB project"
 date = "2026-12-27"
 
 [taxonomies]
-tags=["electronics"]
+tags=["electronics", "embedded"]
 +++
 
 I recently made a PCB for an LED clock with an STM microcontroller. I didn't use any modules or 
@@ -62,7 +62,7 @@ I made the mistake of skipping step 1, and choosing the cheapest crystal I found
 I only discovered my mistakes when I tried to start the RTC using the LSE oscillator. The RTC 
 set-up timed out, and my main program never ran past the set-up functions. 
 
-So, last minute, I ordered another crystal with slightly different specks, and soldered it in. 
+So, last minute, I ordered another crystal with slightly different specs, and soldered it in. 
 It worked !
 
 I also calibrated the oscillator following [this guide](https://community.st.com/stm32-mcus-60/how-to-calibrate-the-stm32-s-real-time-clock-rtc-143098).
